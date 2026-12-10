@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Threshold 2026: £90,000 and What It Means</title>
+<meta name="description" content="The threshold is £90,000 for 2026/27, unchanged since April 2024. Here is what crossing it costs.">
+<link rel="canonical" href="https://hc3526718.github.io/rateworks/vat-threshold-2026/">
+<meta property="og:title" content="VAT Threshold 2026: £90,000 and What It Means">
+<meta property="og:description" content="The threshold is £90,000 for 2026/27, unchanged since April 2024. Here is what crossing it costs.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --paper:#fbf9f5; --ink:#191817; --muted:#6b6660; --line:#e2ddd4;
+  --accent:#1d5c43; --accent-soft:#e8f0eb; --warn:#8a4b12;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-feature-settings:"kern" 1;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0}
+header.site .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.brand{font-weight:650;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+nav.site a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:18px}
+nav.site a:hover{color:var(--ink)}
+main{padding:34px 0 60px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;letter-spacing:-.022em;margin:0 0 10px;font-weight:680}
+h2{font-size:21px;letter-spacing:-.012em;margin:38px 0 10px;font-weight:640}
+h3{font-size:17px;margin:24px 0 6px;font-weight:620}
+p{margin:0 0 14px}
+.lede{font-size:18px;color:var(--muted);margin:0 0 26px;max-width:60ch}
+a{color:var(--accent)}
+.calc{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;margin:22px 0 30px}
+.calc-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:0}
+@media(max-width:640px){.calc-grid{grid-template-columns:1fr}.fields{grid-template-columns:1fr}}
+.calc-in{padding:22px}
+.calc-out{padding:22px;background:var(--accent-soft);border-left:1px solid var(--line)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+.field label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+.field input{
+  width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:7px;
+  font:inherit;font-variant-numeric:tabular-nums;background:#fff;color:var(--ink)
+}
+.field input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.unit{display:flex;align-items:center;gap:6px}
+.unit span{color:var(--muted);font-size:14px}
+.out-label{font-size:13px;color:var(--muted);margin:0 0 2px;text-transform:uppercase;letter-spacing:.06em}
+.out-big{font-size:clamp(34px,6vw,46px);font-weight:680;letter-spacing:-.03em;margin:0;font-variant-numeric:tabular-nums;line-height:1.05}
+.out-sub{margin:6px 0 0;color:var(--muted);font-size:14px}
+.breakdown{margin:18px 0 0;padding:14px 0 0;border-top:1px solid #cfe0d6;display:grid;gap:6px;font-size:14px}
+.breakdown div{display:flex;justify-content:space-between;gap:12px}
+.breakdown dt{color:var(--muted)}
+.breakdown dd{margin:0;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:15px;font-variant-numeric:tabular-nums}
+caption{caption-side:top;text-align:left;color:var(--muted);font-size:13px;padding-bottom:8px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+tbody tr:hover{background:#f6f3ee}
+tbody tr.is-near{background:var(--accent-soft)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+details summary{cursor:pointer;font-weight:600;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"+ ";color:var(--accent)}
+details[open] summary::before{content:"– "}
+details p{margin:10px 0 2px;color:var(--muted)}
+.note{border-left:3px solid var(--accent);padding:2px 0 2px 14px;color:var(--muted);font-size:15px;margin:18px 0}
+.src{font-size:13px;color:var(--muted)}
+footer.site{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13px;color:var(--muted)}
+footer.site a{color:var(--muted)}
+.grid-cards{display:grid;gap:12px;margin:22px 0}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;background:#fff;text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:var(--accent)}
+.card strong{display:block;font-size:16px;margin-bottom:2px}
+.card span{color:var(--muted);font-size:14px}
+.badge{display:inline-block;background:var(--accent);color:#fff;font-size:12px;padding:2px 8px;border-radius:99px;vertical-align:middle;margin-left:8px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"VAT Threshold 2026: £90,000 and What It Means","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Will the threshold change in 2027?","acceptedAnswer":{"@type":"Answer","text":"It is reviewed at each Budget. It has been frozen at £90,000 since April 2024, and no change has been announced for 2027. Treat any number you see for a future year as speculation until it appears on gov.uk."}},{"@type":"Question","name":"Can I deregister if I drop below?","acceptedAnswer":{"@type":"Answer","text":"Yes. If your turnover falls below the deregistration threshold of £88,000 you can ask HMRC to cancel your registration, usually from the start of the next quarter."}},{"@type":"Question","name":"Does the threshold count one-off sales?","acceptedAnswer":{"@type":"Answer","text":"Yes. A single large project counts in full in the rolling 12 months, which is how freelancers get caught out by one big job."}}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/rateworks/">Rate<span>Works</span></a>
+  <nav class="site"><a href="/rateworks/">All calculators</a><a href="/rateworks/about/">Method</a><a href="/rateworks/pack/">The pack</a></nav>
+</div></header>
+<main><div class="wrap">
+  <h1>VAT threshold 2026</h1>
+  <p class="lede">The threshold is £90,000 for 2026/27, unchanged since April 2024. Here is what crossing it costs.</p>
+  <section class="calc" data-variant="vatCheck">
+  <div class="calc-grid">
+    <div class="calc-in"><div class="fields">
+      <div class="field"><label for="turnover">Turnover, last 12 months</label>
+    <input id="turnover" type="number" inputmode="numeric" value="88000" min="0" step="1000"></div></div></div>
+    <div class="calc-out">
+      <p class="out-label">Headroom to the threshold</p>
+      <p class="out-big" id="out-big">—</p>
+      <p class="out-sub" id="out-sub"></p>
+      <dl class="breakdown">
+        <div><dt>Your turnover</dt><dd id="b-turnover">—</dd></div>
+        <div><dt>Threshold</dt><dd id="b-threshold">—</dd></div>
+        <div><dt>Of the limit used</dt><dd id="b-pct">—</dd></div>
+      </dl></div>
+  </div>
+</section>
+  <p>The VAT registration threshold stays at £90,000 for 2026/27. It has not moved since April 2024, when it rose from £85,000, and it is reviewed each Budget rather than indexed automatically.</p>
+  <p>Crossing it is a pricing decision as much as a tax one. If your customers are businesses they reclaim the VAT, so a 20% addition costs them nothing. If they are consumers, you either absorb the 20% or raise your prices by it, and either way your margin changes.</p>
+  <p>Registration also brings the flat rate scheme, which lets some businesses pay a single lower percentage of turnover instead of tracking every input. It suits businesses with few costs and a high margin; for most freelancers with software and equipment to claim, standard accounting wins.</p>
+  <h2>The numbers</h2>
+  <table><caption>The test is a rolling 12 months, checked on any day, not a calendar year.</caption><thead><tr><th>Rolling 12-month turnover</th><th>Headroom left</th><th>Status</th></tr></thead><tr data-turnover="60000"><td>£60,000</td><td>£30,000</td><td>Under the limit</td></tr><tr data-turnover="70000"><td>£70,000</td><td>£20,000</td><td>Under the limit</td></tr><tr data-turnover="75000"><td>£75,000</td><td>£15,000</td><td>Under the limit</td></tr><tr data-turnover="80000"><td>£80,000</td><td>£10,000</td><td>Under the limit</td></tr><tr data-turnover="85000"><td>£85,000</td><td>£5,000</td><td>Under the limit</td></tr><tr data-turnover="88000"><td>£88,000</td><td>£2,000</td><td>Under the limit</td></tr><tr data-turnover="90000"><td>£90,000</td><td>£0</td><td>Exactly at the limit</td></tr><tr data-turnover="95000"><td>£95,000</td><td>£0</td><td>Over: register within 30 days</td></tr><tr data-turnover="105000"><td>£105,000</td><td>£0</td><td>Over: register within 30 days</td></tr></table>
+  <p class="src">Figures for 2026/27, checked against gov.uk on 2026-12-07. Estimator only, not tax advice.</p>
+  <h2>Questions</h2>
+  <details><summary>Will the threshold change in 2027?</summary><p>It is reviewed at each Budget. It has been frozen at £90,000 since April 2024, and no change has been announced for 2027. Treat any number you see for a future year as speculation until it appears on gov.uk.</p></details>
+  <details><summary>Can I deregister if I drop below?</summary><p>Yes. If your turnover falls below the deregistration threshold of £88,000 you can ask HMRC to cancel your registration, usually from the start of the next quarter.</p></details>
+  <details><summary>Does the threshold count one-off sales?</summary><p>Yes. A single large project counts in full in the rolling 12 months, which is how freelancers get caught out by one big job.</p></details>
+  <h2>Other calculators</h2>
+  <div class="grid-cards">
+    <a class="card" href="/rateworks/freelance-day-rate-calculator-uk/"><strong>Freelance day rate calculator</strong><span>Put in the take-home pay you want. Get the day rate that actually produces it.</span></a><a class="card" href="/rateworks/contractor-day-rate-calculator-uk/"><strong>Contractor day rate calculator</strong><span>Work out the day rate a contractor needs to hit a target take-home, after tax and National Insurance.</span></a><a class="card" href="/rateworks/contractor-day-rate-to-salary-calculator/"><strong>Day rate to salary calculator</strong><span>See what a day rate is worth as an employee salary, once tax and the days you cannot bill are counted.</span></a><a class="card" href="/rateworks/self-employed-take-home-pay-calculator-uk/"><strong>Self-employed take-home pay calculator</strong><span>Enter your profit. See exactly what you keep after income tax and Class 4 National Insurance.</span></a><a class="card" href="/rateworks/sole-trader-take-home-pay-calculator/"><strong>Sole trader take-home pay calculator</strong><span>What a sole trader actually keeps from a year of profit, after tax and National Insurance.</span></a>
+  </div>
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>RateWorks publishes free UK freelance money calculators. Rates come from <a href="https://www.gov.uk/income-tax-rates">gov.uk</a> and are checked each tax year. Nothing here is regulated financial advice.</p>
+  <p>Tax year 2026/27. Last checked 2026-12-07.</p>
+</div></footer>
+<script>// The one implementation of the UK self-employed money maths.
+// Pure: no imports, no DOM, no Node APIs. That is deliberate, because
+// build.mjs inlines this exact file into every page and the browser runs it,
+// while the server runs the same functions to render the tables. One source,
+// one behaviour, no drift.
+//
+// Figures for the 2026/27 tax year, read from gov.uk on 2026-12-07:
+//   https://www.gov.uk/income-tax-rates
+//   https://www.gov.uk/self-employed-national-insurance-rates
+//   https://www.gov.uk/vat-registration-thresholds
+
+const RATES = {
+  taxYear: '2026/27',
+  checkedOn: '2026-12-07',
+  personalAllowance: 12570,
+  basicRate: 0.20,
+  higherRate: 0.40,
+  additionalRate: 0.45,
+  basicBandTop: 50270,
+  higherBandTop: 125140,
+  paTaperFrom: 100000,
+  paTaperEndsAt: 125140,
+  class4LowerRate: 0.06,
+  class4UpperRate: 0.02,
+  class4LowerBandTop: 50270,
+  class4Threshold: 12570,
+  class2Weekly: 3.65,
+  smallProfitsThreshold: 7105,
+  vatThreshold: 90000,
+};
+
+function personalAllowanceFor(income) {
+  if (income <= RATES.paTaperFrom) return RATES.personalAllowance;
+  if (income >= RATES.paTaperEndsAt) return 0;
+  const reduction = Math.floor((income - RATES.paTaperFrom) / 2);
+  return Math.max(0, RATES.personalAllowance - reduction);
+}
+
+// Bands are defined on taxable income, so the widths shrink as the personal
+// allowance tapers away. Getting this wrong overstates tax in the £100k-£125k
+// window, which is where freelancers actually live.
+function incomeTax(profit) {
+  if (!(profit > 0)) return 0;
+  const allowance = personalAllowanceFor(profit);
+  const taxable = Math.max(0, profit - allowance);
+  const basicWidth = Math.max(0, RATES.basicBandTop - allowance);
+  const higherWidth = Math.max(0, RATES.higherBandTop - allowance - basicWidth);
+  let tax = 0;
+  tax += Math.min(taxable, basicWidth) * RATES.basicRate;
+  tax += Math.min(Math.max(taxable - basicWidth, 0), higherWidth) * RATES.higherRate;
+  tax += Math.max(taxable - basicWidth - higherWidth, 0) * RATES.additionalRate;
+  return tax;
+}
+
+function class4(profit) {
+  if (!(profit > RATES.class4Threshold)) return 0;
+  const lower = Math.min(profit, RATES.class4LowerBandTop) - RATES.class4Threshold;
+  const upper = Math.max(0, profit - RATES.class4LowerBandTop);
+  return Math.max(0, lower) * RATES.class4LowerRate + upper * RATES.class4UpperRate;
+}
+
+function takeHome(profit) {
+  const p = Math.max(0, Number(profit) || 0);
+  const tax = incomeTax(p);
+  const ni = class4(p);
+  return {
+    profit: p,
+    incomeTax: tax,
+    nationalInsurance: ni,
+    deductions: tax + ni,
+    net: p - tax - ni,
+    effectiveRate: p > 0 ? (tax + ni) / p : 0,
+  };
+}
+
+function profitForNet(targetNet) {
+  const target = Math.max(0, Number(targetNet) || 0);
+  if (target <= 0) return 0;
+  let lo = 0;
+  let hi = Math.max(target * 2, 20000);
+  while (takeHome(hi).net < target && hi < 50000000) hi *= 2;
+  for (let i = 0; i < 90; i++) {
+    const mid = (lo + hi) / 2;
+    if (takeHome(mid).net < target) lo = mid; else hi = mid;
+  }
+  return (lo + hi) / 2;
+}
+
+function billableDays(opts) {
+  const daysPerWeek = num(opts?.daysPerWeek, 5);
+  const holidayDays = num(opts?.holidayDays, 28);
+  const sickDays = num(opts?.sickDays, 5);
+  const adminPct = num(opts?.adminPct, 20) / 100;
+  const workingWeeks = 52 - holidayDays / 5;
+  const grossDays = workingWeeks * daysPerWeek;
+  return Math.max(1, grossDays * (1 - adminPct) - sickDays);
+}
+
+function dayRateFor(opts) {
+  const days = billableDays(opts);
+  const overheads = num(opts?.overheads, 0);
+  const pension = num(opts?.pension, 0);
+  const targetNet = num(opts?.targetNet, 40000);
+  const profitNeeded = profitForNet(targetNet);
+  const revenue = profitNeeded + overheads + pension;
+  return {
+    days,
+    profitNeeded,
+    revenue,
+    dayRate: revenue / days,
+    hourlyRate: revenue / days / 8,
+    targetNet,
+  };
+}
+
+function takeHomeForDayRate(opts) {
+  const days = billableDays(opts);
+  const dayRate = num(opts?.dayRate, 500);
+  const overheads = num(opts?.overheads, 0);
+  const pension = num(opts?.pension, 0);
+  const revenue = dayRate * days;
+  const profit = Math.max(0, revenue - overheads - pension);
+  return { days, revenue, profit, dayRate, ...takeHome(profit) };
+}
+
+function vatStatus(opts) {
+  const t = Math.max(0, Number(opts?.turnover) || 0);
+  const limit = num(opts?.threshold, RATES.vatThreshold);
+  return {
+    turnover: t,
+    threshold: limit,
+    registered: t > limit,
+    headroom: limit - t,
+    pctOfLimit: limit > 0 ? t / limit : 0,
+  };
+}
+
+function num(v, fallback) {
+  const n = Number(v);
+  return Number.isFinite(n) ? n : fallback;
+}
+
+function money(n) {
+  const v = Math.round(Number(n) || 0);
+  return new Intl.NumberFormat('en-GB', {
+    style: 'currency', currency: 'GBP', maximumFractionDigits: 0,
+  }).format(v);
+}
+
+function money2(n) {
+  return new Intl.NumberFormat('en-GB', {
+    style: 'currency', currency: 'GBP', minimumFractionDigits: 2, maximumFractionDigits: 2,
+  }).format(Number(n) || 0);
+}
+
+function pct(n) {
+  return ((Number(n) || 0) * 100).toFixed(1) + '%';
+}
+
+
+(function(){
+  const $ = (id) => document.getElementById(id);
+  const num = (id, d) => { const el = $(id); if (!el) return d; const v = Number(el.value); return Number.isFinite(v) ? v : d; };
+  const gbp = (n) => new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP',maximumFractionDigits:0}).format(Math.round(n||0));
+  const variant = document.querySelector('.calc')?.dataset.variant;
+  if (!variant) return;
+
+  function readDays(){
+    return { daysPerWeek: num('daysPerWeek',5), holidayDays: num('holidayDays',28), sickDays: num('sickDays',5), adminPct: num('adminPct',20) };
+  }
+
+  function run(){
+    if (variant === 'dayrateFromSalary'){
+      const r = dayRateFor({ targetNet: num('targetNet',40000), overheads: num('overheads',0), pension: num('pension',0), ...readDays() });
+      $('out-big').textContent = gbp(r.dayRate);
+      $('out-sub').textContent = gbp(r.hourlyRate) + ' an hour at 8 hours a day';
+      $('b-days').textContent = Math.round(r.days) + ' days';
+      $('b-profit').textContent = gbp(r.profitNeeded);
+      $('b-revenue').textContent = gbp(r.revenue);
+      $('b-tax').textContent = gbp(takeHome(r.profitNeeded).deductions);
+      markNearest('tr[data-net]','data-net',num('targetNet',40000));
+    }
+    if (variant === 'salaryFromDayRate'){
+      const r = takeHomeForDayRate({ dayRate: num('dayRate',500), overheads: num('overheads',0), pension: num('pension',0), ...readDays() });
+      $('out-big').textContent = gbp(r.profit);
+      $('out-sub').textContent = 'same take-home as ' + gbp(r.net) + ' a year, or ' + gbp(r.net/12) + ' a month';
+      $('b-days').textContent = Math.round(r.days) + ' days';
+      $('b-revenue').textContent = gbp(r.revenue);
+      $('b-profit').textContent = gbp(r.profit);
+      $('b-tax').textContent = gbp(r.deductions);
+      $('b-net').textContent = gbp(r.net);
+      markNearest('tr[data-rate]','data-rate',num('dayRate',500));
+    }
+    if (variant === 'takeHomeFromProfit'){
+      const r = takeHome(num('profit',45000));
+      $('out-big').textContent = gbp(r.net);
+      $('out-sub').textContent = gbp(r.net/12) + ' a month';
+      $('b-tax').textContent = gbp(r.incomeTax);
+      $('b-ni').textContent = gbp(r.nationalInsurance);
+      $('b-rate').textContent = (r.effectiveRate*100).toFixed(1) + '%';
+      $('b-monthly').textContent = gbp(r.net/12);
+      markNearest('tr[data-profit]','data-profit',num('profit',45000));
+    }
+    if (variant === 'vatCheck'){
+      const v = vatStatus({ turnover: num('turnover',78000) });
+      $('out-big').textContent = v.registered ? 'Over the limit' : gbp(v.headroom);
+      $('out-sub').textContent = v.registered ? 'You need to register within 30 days of crossing £90,000' : 'before you have to register for VAT';
+      $('b-turnover').textContent = gbp(v.turnover);
+      $('b-threshold').textContent = gbp(v.threshold);
+      $('b-pct').textContent = Math.round(v.pctOfLimit*100) + '%';
+      markNearest('tr[data-turnover]','data-turnover',v.turnover);
+    }
+  }
+
+  function markNearest(sel, attr, value){
+    let best = null, bestD = Infinity;
+    document.querySelectorAll(sel).forEach(tr => {
+      const v = Number(tr.getAttribute(attr));
+      const d = Math.abs(v - value);
+      if (d < bestD){ bestD = d; best = tr; }
+    });
+    document.querySelectorAll('tbody tr').forEach(tr => tr.classList.remove('is-near'));
+    if (best) best.classList.add('is-near');
+  }
+
+  document.querySelectorAll('.calc input').forEach(el => el.addEventListener('input', run));
+  run();
+})();
+</script>
+</body>
+</html>
