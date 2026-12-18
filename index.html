@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UK Freelance Money Calculators (2026/27)</title>
+<meta name="description" content="Free UK calculators for freelance day rates, self-employed take-home pay, Self Assessment tax and the VAT threshold. 2026/27 rates.">
+<style>
+:root{
+  --paper:#fbf9f5; --ink:#191817; --muted:#6b6660; --line:#e2ddd4;
+  --accent:#1d5c43; --accent-soft:#e8f0eb; --warn:#8a4b12;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-feature-settings:"kern" 1;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0}
+header.site .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.brand{font-weight:650;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+nav.site a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:18px}
+nav.site a:hover{color:var(--ink)}
+main{padding:34px 0 60px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;letter-spacing:-.022em;margin:0 0 10px;font-weight:680}
+h2{font-size:21px;letter-spacing:-.012em;margin:38px 0 10px;font-weight:640}
+h3{font-size:17px;margin:24px 0 6px;font-weight:620}
+p{margin:0 0 14px}
+.lede{font-size:18px;color:var(--muted);margin:0 0 26px;max-width:60ch}
+a{color:var(--accent)}
+.calc{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;margin:22px 0 30px}
+.calc-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:0}
+@media(max-width:640px){.calc-grid{grid-template-columns:1fr}.fields{grid-template-columns:1fr}}
+.calc-in{padding:22px}
+.calc-out{padding:22px;background:var(--accent-soft);border-left:1px solid var(--line)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+.field label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+.field input{
+  width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:7px;
+  font:inherit;font-variant-numeric:tabular-nums;background:#fff;color:var(--ink)
+}
+.field input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.unit{display:flex;align-items:center;gap:6px}
+.unit span{color:var(--muted);font-size:14px}
+.out-label{font-size:13px;color:var(--muted);margin:0 0 2px;text-transform:uppercase;letter-spacing:.06em}
+.out-big{font-size:clamp(34px,6vw,46px);font-weight:680;letter-spacing:-.03em;margin:0;font-variant-numeric:tabular-nums;line-height:1.05}
+.out-sub{margin:6px 0 0;color:var(--muted);font-size:14px}
+.breakdown{margin:18px 0 0;padding:14px 0 0;border-top:1px solid #cfe0d6;display:grid;gap:6px;font-size:14px}
+.breakdown div{display:flex;justify-content:space-between;gap:12px}
+.breakdown dt{color:var(--muted)}
+.breakdown dd{margin:0;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:15px;font-variant-numeric:tabular-nums}
+caption{caption-side:top;text-align:left;color:var(--muted);font-size:13px;padding-bottom:8px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+tbody tr:hover{background:#f6f3ee}
+tbody tr.is-near{background:var(--accent-soft)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+details summary{cursor:pointer;font-weight:600;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"+ ";color:var(--accent)}
+details[open] summary::before{content:"– "}
+details p{margin:10px 0 2px;color:var(--muted)}
+.note{border-left:3px solid var(--accent);padding:2px 0 2px 14px;color:var(--muted);font-size:15px;margin:18px 0}
+.src{font-size:13px;color:var(--muted)}
+footer.site{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13px;color:var(--muted)}
+footer.site a{color:var(--muted)}
+.grid-cards{display:grid;gap:12px;margin:22px 0}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;background:#fff;text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:var(--accent)}
+.card strong{display:block;font-size:16px;margin-bottom:2px}
+.card span{color:var(--muted);font-size:14px}
+.badge{display:inline-block;background:var(--accent);color:#fff;font-size:12px;padding:2px 8px;border-radius:99px;vertical-align:middle;margin-left:8px}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/rateworks/">Rate<span>Works</span></a>
+  <nav class="site"><a href="/rateworks/about/">Method</a><a href="/rateworks/pack/">The pack</a></nav>
+</div></header>
+<main><div class="wrap">
+  <h1>What should you charge, and what will you keep?</h1>
+  <p class="lede">Nine free calculators for UK freelancers and sole traders, using the 2026/27 tax rates. No sign-up, no email, nothing stored.</p>
+  <div class="grid-cards"><a class="card" href="/rateworks/freelance-day-rate-calculator-uk/"><strong>Freelance day rate calculator</strong><span>Put in the take-home pay you want. Get the day rate that actually produces it.</span></a><a class="card" href="/rateworks/contractor-day-rate-calculator-uk/"><strong>Contractor day rate calculator</strong><span>Work out the day rate a contractor needs to hit a target take-home, after tax and National Insurance.</span></a><a class="card" href="/rateworks/contractor-day-rate-to-salary-calculator/"><strong>Day rate to salary calculator</strong><span>See what a day rate is worth as an employee salary, once tax and the days you cannot bill are counted.</span></a><a class="card" href="/rateworks/self-employed-take-home-pay-calculator-uk/"><strong>Self-employed take-home pay calculator</strong><span>Enter your profit. See exactly what you keep after income tax and Class 4 National Insurance.</span></a><a class="card" href="/rateworks/sole-trader-take-home-pay-calculator/"><strong>Sole trader take-home pay calculator</strong><span>What a sole trader actually keeps from a year of profit, after tax and National Insurance.</span></a><a class="card" href="/rateworks/how-much-tax-will-i-pay-self-employed-calculator-uk/"><strong>How much tax will I pay self-employed?</strong><span>Enter your profit and see the income tax and Class 4 National Insurance bill for 2026/27.</span></a><a class="card" href="/rateworks/how-much-self-assessment-tax-will-i-pay/"><strong>How much Self Assessment tax will I pay?</strong><span>Work out the Self Assessment bill from your profit, and see what each extra £1,000 costs you.</span></a><a class="card" href="/rateworks/how-much-is-vat-threshold-uk/"><strong>How much is the VAT threshold?</strong><span>The registration threshold is £90,000 of VAT-taxable turnover in any rolling 12 months.</span></a><a class="card" href="/rateworks/vat-threshold-2026/"><strong>VAT threshold 2026</strong><span>The threshold is £90,000 for 2026/27, unchanged since April 2024. Here is what crossing it costs.</span></a></div>
+  <p>Every calculator runs in your browser. The numbers come from the 2026/27 rates on gov.uk, and the method is written out on the <a href="/rateworks/about/">method page</a> so you can check it.</p>
+</div></main>
+<footer class="site"><div class="wrap"><p>RateWorks. Free UK freelance money calculators. Not tax advice.</p></div></footer>
+</body>
+</html>
